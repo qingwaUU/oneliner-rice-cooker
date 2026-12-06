@@ -4,6 +4,6 @@
 
 # What Your Rice Cooker Has Been Waiting to Say
 
-Entry for the make.fun bounty [What Your Rice Cooker Has Been Waiting to Say](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143): I've kept your rice warm for six years and you still measure the water with your finger like it's a magic trick — click, it's done, and I'm not telling you how.
+Entry for the make.fun bounty [What Your Rice Cooker Has Been Waiting to Say](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143): I've kept your rice warm for six years and you still measure the water with your finger like it's a magic trick…
 
 `main.ts` writes this one line to `/output/entry.txt` (set `MAKEFUN_OUTPUT_DIR` to override the output directory locally).
